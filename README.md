@@ -10,4 +10,4 @@ An interactive web app for pharmacy students, educators and formulation scientis
 - **Mass, volume and density** solver
 - Real-time results, works on mobile, light and dark mode
 
-
+🔗 **[Try the live  →](https://krishna-stack111.github.io/Pharm-Calculation-Simulation/)**
